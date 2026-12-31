@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Personal data
+memory/*
+!memory/.gitkeep
+
+# Large model files
+model/*
+!model/.gitkeep
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tempCodeRunnerFile.py
+*.tmp
+
+# Generated audio
+senorita_voice.mp3
+
+# Environment secrets
+.env
+# Local application settings
+current_chat_id.txt
+settings.json
+
+# Personal notes
+notes.txt
+notes_txt
+
+
+settings.json
+current_chat_id.txt
+notes.txt
+notes_txt
+test_input.py
